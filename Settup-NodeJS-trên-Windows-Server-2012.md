@@ -1,11 +1,11 @@
-# 1. Tạo thư mục chứa toàn bộ source code file *.js
+# 1. Copy thư mục **dist **trong project ( thư mục chưa tất cả các file *.js )
 # 2. Trỏ đường dẫn tới tên miền trên iinode
 # 3. Chỉnh sửa file index.js hoặc app.js 
 *  Chỉnh sửa port localhost từ xxxx thành **process.env.PORT** 
 `app_1.default.listen(process.env.PORT);`
 
 # 4. Tạo file web.config
-Chú ý phần hello.js thay bằng tên file *.js của mình
+Chú ý phần hello.js thay bằng tên file server.js của mình ( app.js )
 `<configuration>`
 
   `<system.webServer>`
@@ -76,6 +76,7 @@ Chú ý phần hello.js thay bằng tên file *.js của mình
   `</system.webServer>`
 
 `</configuration>`
- # 5. Setup file Config Database ! Port thành Localhost và Database 
+
+ # 5. Setup file Config Database ! Port thành Localhost và Database cần trỏ tới
 **Chi tiết ở https://github.com/tjanczuk/iisnode/blob/master/src/samples/configuration/web.config**
 ### Vô Start Server vô xem phần thưởng nào
