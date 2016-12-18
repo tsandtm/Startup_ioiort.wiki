@@ -76,6 +76,6 @@ Chú ý phần hello.js thay bằng tên file *.js của mình
   `</system.webServer>`
 
 `</configuration>`
-
+ # 5. Setup file Config Database ! Port thành Localhost và Database 
 **Chi tiết ở https://github.com/tjanczuk/iisnode/blob/master/src/samples/configuration/web.config**
 ### Vô Start Server vô xem phần thưởng nào
